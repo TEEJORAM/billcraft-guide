@@ -10,6 +10,7 @@ The shop, people and numbers in the pictures are made up.
 | `new-owner.html`, `new-counter.html` | The first day, as steps in order |
 | `owner.html`, `counter.html` | Daily work, as questions that open |
 | `style.css`, `images/` | The look and the pictures |
+| `project/` | Not part of the guide: BillCraft's design screens (`design/`) and pull request review pictures (`changes/<change-id>/`) |
 
 ## Add or change something
 
