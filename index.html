@@ -6,7 +6,10 @@
 <title>Billcraft guide</title>
 <meta name="description" content="How to use Billcraft, step by step, with pictures.">
 <style>
-  :root { --ink: #17171b; --soft: #5a5a66; --line: #dedee3; --paper: #fff; --back: #f3f3f4; --teal: #0b6e63; --amber: #fdf3cf; }
+  :root { color-scheme: light dark; --ink: #17171b; --soft: #5a5a66; --line: #dedee3; --paper: #fff; --back: #f3f3f4; --teal: #0b6e63; --amber: #fdf3cf; }
+  @media (prefers-color-scheme: dark) {
+    :root { --ink: #ececf0; --soft: #a9a9b6; --line: #3a3a42; --paper: #1d1d21; --back: #121214; --teal: #4fd1bd; --amber: #3a300f; }
+  }
   * { box-sizing: border-box; }
   html { scroll-behavior: smooth; scroll-padding-top: 1.5rem; }
   body { margin: 0; color: var(--ink); background: var(--back); font: 1.0625rem/1.55 system-ui, "Segoe UI", Roboto, sans-serif; }
@@ -49,7 +52,7 @@
     section { padding: 1.25rem 1rem; }
     .steps > li { grid-template-columns: minmax(0, 1fr); gap: .9rem; }
   }
-  @media print { nav { display: none; } .page { display: block; } .steps > li, .edges > li { break-inside: avoid; } }
+  @media print { :root { color-scheme: light; --ink: #17171b; --soft: #5a5a66; --line: #dedee3; --paper: #fff; --back: #f3f3f4; --teal: #0b6e63; --amber: #fdf3cf; } nav { display: none; } .page { display: block; } .steps > li, .edges > li { break-inside: avoid; } }
   @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 </style>
 </head>
