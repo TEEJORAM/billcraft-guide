@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Counter guide · Billcraft guide</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <p class="home"><a href="index.html">← All guides</a></p>
+  <h1>Counter guide</h1>
+  <p class="lead">For everyone who makes bills. New here? Start with <a href="new-counter.html">your first day</a>.</p>
+  <p class="hint">Press a question to open it. Press a picture to make it bigger.</p>
+
+  <h2 class="group">Make a bill</h2>
+  <details id="cash">
+    <summary>How do I make a cash bill?</summary>
+    <ol class="steps">
+      <li>
+        <div><h3>Scan the items</h3><p>Or type the item code and press <kbd>Enter</kbd>. Type <kbd>3*</kbd> before the code to add three.</p></div>
+        <a class="pic" href="images/cash-2-lines.webp"><img src="images/cash-2-lines.webp" alt="Scan the items" width="1600" height="1000" loading="lazy"></a>
+      </li>
+      <li>
+        <div><h3>Press <b>Pay</b></h3><p>Type the cash you were given. Press <b>Take payment</b>.</p></div>
+        <a class="pic" href="images/cash-5-pay.webp"><img src="images/cash-5-pay.webp" alt="Press Pay" width="1600" height="1000" loading="lazy"></a>
+      </li>
+      <li>
+        <div><h3>Give the change</h3><p>The amount is shown in green.</p></div>
+        <a class="pic" href="images/cash-6-saved.webp"><img src="images/cash-6-saved.webp" alt="Give the change" width="1600" height="1000" loading="lazy"></a>
+      </li>
+    </ol>
+    <h3 class="what-if">If something goes wrong</h3>
+    <ul class="edges">
+      <li>
+        <a class="pic" href="images/cash-x-short.webp"><img src="images/cash-x-short.webp" alt="The cash is too little" width="1600" height="1000" loading="lazy"></a>
+        <h4>The cash is too little</h4><p>Take the rest from the customer. Or lower the cash amount and press <b>Add payment</b> to take the rest by UPI or card.</p>
+      </li>
+      <li>
+        <a class="pic" href="images/cash-x-stock.webp"><img src="images/cash-x-stock.webp" alt="Not enough in stock" width="1600" height="1000" loading="lazy"></a>
+        <h4>Not enough in stock</h4><p>Press <b>Bill 2</b> to sell what is left. If there are more on the shelf, ask a manager to update the stock.</p>
+      </li>
+    </ul>
+  </details>
+  <details id="find">
+    <summary>How do I add an item without a barcode?</summary>
+    <ol class="steps">
+      <li>
+        <div><h3>Press <b>Find by name</b></h3><p>Type part of the name. Press <kbd>Enter</kbd> to add it.</p></div>
+        <a class="pic" href="images/cash-3-find.webp"><img src="images/cash-3-find.webp" alt="Press Find by name" width="1600" height="1000" loading="lazy"></a>
+      </li>
+    </ol>
+    <h3 class="what-if">If something goes wrong</h3>
+    <ul class="edges">
+      <li>
+        <a class="pic" href="images/cash-x-unknown.webp"><img src="images/cash-x-unknown.webp" alt="No item matches" width="1600" height="1000" loading="lazy"></a>
+        <h4>No item matches</h4><p>Check the spelling. If it is a new item, ask the owner to add it.</p>
+      </li>
+    </ul>
+  </details>
+  <details id="change">
+    <summary>How do I change or remove an item on the bill?</summary>
+    <ol class="steps">
+      <li>
+        <div><h3>Press <kbd>Enter</kbd> while the scan box is empty</h3><p>Change the quantity, or type a discount in rupees. Press <b>Save</b>. To take the item off, press <b>Remove line</b>.</p></div>
+        <a class="pic" href="images/cash-4-line.webp"><img src="images/cash-4-line.webp" alt="Press Enter while the scan box is empty" width="1600" height="1000" loading="lazy"></a>
+      </li>
+    </ol>
+    <h3 class="what-if">If something goes wrong</h3>
+    <ul class="edges">
+      <li>
+        <a class="pic" href="images/hold-x-price.webp"><img src="images/hold-x-price.webp" alt="You cannot change the price" width="1600" height="1000" loading="lazy"></a>
+        <h4>You cannot change the price</h4><p>Only a manager or the owner can do that.</p>
+      </li>
+    </ul>
+  </details>
+  <details id="kinds">
+    <summary>How do I sell a phone, loose goods or medicine?</summary>
+    <ol class="steps">
+      <li>
+        <div><h3>Phone or other item with a serial number</h3><p>Scan the serial number or IMEI on the box.</p></div>
+        <a class="pic" href="images/kinds-1-serial.webp"><img src="images/kinds-1-serial.webp" alt="Phone or other item with a serial number" width="1600" height="1000" loading="lazy"></a>
+      </li>
+      <li>
+        <div><h3>Loose goods</h3><p>Type the weight. Here it is 1.5 kg.</p></div>
+        <a class="pic" href="images/kinds-2-weight.webp"><img src="images/kinds-2-weight.webp" alt="Loose goods" width="1600" height="1000" loading="lazy"></a>
+      </li>
+      <li>
+        <div><h3>Medicine or other item with batches</h3><p>Choose the batch printed on the pack.</p></div>
+        <a class="pic" href="images/kinds-3-batch.webp"><img src="images/kinds-3-batch.webp" alt="Medicine or other item with batches" width="1600" height="1000" loading="lazy"></a>
+      </li>
+    </ol>
+    <h3 class="what-if">If something goes wrong</h3>
+    <ul class="edges">
+      <li>
+        <a class="pic" href="images/kinds-x-serial-empty.webp"><img src="images/kinds-x-serial-empty.webp" alt="You left the serial number empty" width="1600" height="1000" loading="lazy"></a>
+        <h4>You left the serial number empty</h4><p>The item cannot be sold without it.</p>
+      </li>
+      <li>
+        <a class="pic" href="images/kinds-x-serial-sold.webp"><img src="images/kinds-x-serial-sold.webp" alt="&quot;This serial number is not in stock&quot;" width="1600" height="1000" loading="lazy"></a>
+        <h4>"This serial number is not in stock"</h4><p>It was sold already or typed wrongly. Check the number on the box.</p>
+      </li>
+    </ul>
+  </details>
+  <details id="discard">
+    <summary>The customer does not want anything. How do I clear the bill?</summary>
+    <ol class="steps">
+      <li>
+        <div><h3>Press <b>Discard bill</b></h3><p>Press <b>Discard</b> again to be sure. You cannot get the bill back.</p></div>
+        <a class="pic" href="images/cash-x-discard.webp"><img src="images/cash-x-discard.webp" alt="Press Discard bill" width="1600" height="1000" loading="lazy"></a>
+      </li>
+    </ol>
+  </details>
+
+  <h2 class="group">Take payment</h2>
+  <details id="upi">
+    <summary>How do I take UPI or card?</summary>
+    <ol class="steps">
+      <li>
+        <div><h3>Press <b>Pay</b> and choose <b>UPI</b></h3><p>Type the 12-digit UTR number. For a card, choose <b>Card</b> and type its last four digits.</p></div>
+        <a class="pic" href="images/payments-1-upi.webp"><img src="images/payments-1-upi.webp" alt="Press Pay and choose UPI" width="1600" height="1000" loading="lazy"></a>
+      </li>
+    </ol>
+    <h3 class="what-if">If something goes wrong</h3>
+    <ul class="edges">
+      <li>
+        <a class="pic" href="images/payments-x-utr-used.webp"><img src="images/payments-x-utr-used.webp" alt="&quot;This UPI reference was already used&quot;" width="1600" height="1000" loading="lazy"></a>
+        <h4>"This UPI reference was already used"</h4><p>The number belongs to an older payment. Check that the money really came before you give the goods.</p>
+      </li>
+    </ul>
+  </details>
+  <details id="split">
+    <summary>How do I take part cash and part UPI?</summary>
+    <ol class="steps">
+      <li>
+        <div><h3>Press <b>Pay</b> and type the cash part</h3><p>Press <b>Add payment</b> and choose <b>UPI</b>. The rest of the amount is filled in for you.</p></div>
+        <a class="pic" href="images/payments-2-split.webp"><img src="images/payments-2-split.webp" alt="Press Pay and type the cash part" width="1600" height="1000" loading="lazy"></a>
+      </li>
+    </ol>
+    <h3 class="what-if">If something goes wrong</h3>
+    <ul class="edges">
+      <li>
+        <a class="pic" href="images/payments-x-over.webp"><img src="images/payments-x-over.webp" alt="The two amounts are too much" width="1600" height="1000" loading="lazy"></a>
+        <h4>The two amounts are too much</h4><p>Together they must be the same as the bill.</p>
+      </li>
+    </ul>
+  </details>
+  <details id="khata">
+    <summary>How do I sell on khata (pay later)?</summary>
+    <ol class="steps">
+      <li>
+        <div><h3>Add the customer first</h3><p>Press <b>Add</b> or <kbd>F4</kbd>. Type the name and press <b>Use customer</b>.</p></div>
+        <a class="pic" href="images/hold-1-customer.webp"><img src="images/hold-1-customer.webp" alt="Add the customer first" width="1600" height="1000" loading="lazy"></a>
+      </li>
+      <li>
+        <div><h3>Press <b>Pay</b> and choose <b>Khata (credit)</b></h3><p>Press <b>Take payment</b>.</p></div>
+        <a class="pic" href="images/payments-3-khata.webp"><img src="images/payments-3-khata.webp" alt="Press Pay and choose Khata (credit)" width="1600" height="1000" loading="lazy"></a>
+      </li>
+      <li>
+        <div><h3>Saved</h3><p>The amount is now in the customer's khata.</p></div>
+        <a class="pic" href="images/payments-4-khata-saved.webp"><img src="images/payments-4-khata-saved.webp" alt="Saved" width="1600" height="1000" loading="lazy"></a>
+      </li>
+    </ol>
+    <h3 class="what-if">If something goes wrong</h3>
+    <ul class="edges">
+      <li>
+        <a class="pic" href="images/payments-x-limit.webp"><img src="images/payments-x-limit.webp" alt="&quot;The credit limit does not allow this&quot;" width="1600" height="1000" loading="lazy"></a>
+        <h4>"The credit limit does not allow this"</h4><p>The customer already owes too much. Take cash or UPI, or ask them to pay some of the khata first.</p>
+      </li>
+    </ul>
+  </details>
+  <details id="collect">
+    <summary>A customer came to pay their khata. What do I do?</summary>
+    <ol class="steps">
+      <li>
+        <div><h3>Open <b>Customers</b> and press <b>Owes money</b></h3><p>Click the customer's name.</p></div>
+        <a class="pic" href="images/khata-3-page.webp"><img src="images/khata-3-page.webp" alt="Open Customers and press Owes money" width="1600" height="1000" loading="lazy"></a>
+      </li>
+      <li>
+        <div><h3>Press <b>Take khata payment</b></h3><p>Type how much they pay. It can be less than they owe.</p></div>
+        <a class="pic" href="images/khata-4-payment.webp"><img src="images/khata-4-payment.webp" alt="Press Take khata payment" width="1600" height="1000" loading="lazy"></a>
+      </li>
+      <li>
+        <div><h3>Done</h3><p>The khata is lower now.</p></div>
+        <a class="pic" href="images/khata-5-paid.webp"><img src="images/khata-5-paid.webp" alt="Done" width="1600" height="1000" loading="lazy"></a>
+      </li>
+    </ol>
+    <h3 class="what-if">If something goes wrong</h3>
+    <ul class="edges">
+      <li>
+        <a class="pic" href="images/khata-x-too-much.webp"><img src="images/khata-x-too-much.webp" alt="&quot;The payment is more than is due&quot;" width="1600" height="1000" loading="lazy"></a>
+        <h4>"The payment is more than is due"</h4><p>Type the amount they owe, or less.</p>
+      </li>
+    </ul>
+  </details>
+
+  <h2 class="group">Customers, hold and discount</h2>
+  <details id="new-customer">
+    <summary>How do I add a new customer?</summary>
+    <ol class="steps">
+      <li>
+        <div><h3>Press <kbd>F4</kbd>, then <b>New customer</b></h3><p>Type the name and mobile number. Add the GSTIN if they want a business bill.</p></div>
+        <a class="pic" href="images/hold-2-new-customer.webp"><img src="images/hold-2-new-customer.webp" alt="Press F4, then New customer" width="1600" height="1000" loading="lazy"></a>
+      </li>
+      <li>
+        <div><h3>Done</h3><p>The name is on the bill.</p></div>
+        <a class="pic" href="images/hold-3-on-bill.webp"><img src="images/hold-3-on-bill.webp" alt="Done" width="1600" height="1000" loading="lazy"></a>
+      </li>
+    </ol>
+    <h3 class="what-if">If something goes wrong</h3>
+    <ul class="edges">
+      <li>
+        <a class="pic" href="images/hold-x-phone.webp"><img src="images/hold-x-phone.webp" alt="&quot;Enter a 10 digit mobile number&quot;" width="1600" height="1000" loading="lazy"></a>
+        <h4>"Enter a 10 digit mobile number"</h4><p>Check the number and type it again.</p>
+      </li>
+    </ul>
+  </details>
+  <details id="hold">
+    <summary>The customer forgot something. How do I keep the bill for later?</summary>
+    <ol class="steps">
+      <li>
+        <div><h3>Press <b>Hold</b></h3><p>The bill is kept. You can serve the next customer.</p></div>
+        <a class="pic" href="images/hold-4-held.webp"><img src="images/hold-4-held.webp" alt="Press Hold" width="1600" height="1000" loading="lazy"></a>
+      </li>
+      <li>
+        <div><h3>Press <b>Held bills</b> to get it back</h3><p>Choose the bill and go on.</p></div>
+        <a class="pic" href="images/hold-5-list.webp"><img src="images/hold-5-list.webp" alt="Press Held bills to get it back" width="1600" height="1000" loading="lazy"></a>
+      </li>
+    </ol>
+  </details>
+  <details id="discount">
+    <summary>How do I give a discount?</summary>
+    <ol class="steps">
+      <li>
+        <div><h3>Press <b>Bill discount</b></h3><p>Choose percent or rupees, type the number and press <b>Save</b>.</p></div>
+        <a class="pic" href="images/hold-6-discount.webp"><img src="images/hold-6-discount.webp" alt="Press Bill discount" width="1600" height="1000" loading="lazy"></a>
+      </li>
+      <li>
+        <div><h3>Done</h3><p>The total is lower.</p></div>
+        <a class="pic" href="images/hold-7-discounted.webp"><img src="images/hold-7-discounted.webp" alt="Done" width="1600" height="1000" loading="lazy"></a>
+      </li>
+    </ol>
+    <h3 class="what-if">If something goes wrong</h3>
+    <ul class="edges">
+      <li>
+        <a class="pic" href="images/hold-x-discount-limit.webp"><img src="images/hold-x-discount-limit.webp" alt="&quot;You do not have permission&quot;" width="1600" height="1000" loading="lazy"></a>
+        <h4>"You do not have permission"</h4><p>Counter staff can give up to 10%. For more, ask a manager.</p>
+      </li>
+    </ul>
+  </details>
+
+  <h2 class="group">Old bills</h2>
+  <details id="old-bill">
+    <summary>How do I find and print an old bill?</summary>
+    <ol class="steps">
+      <li>
+        <div><h3>Open <b>Bills</b></h3><p>Type the end of the bill number, or the customer's name, and press <kbd>Enter</kbd>. Click the bill and press <b>Print</b> or <b>PDF</b>.</p></div>
+        <a class="pic" href="images/bills-1-list.webp"><img src="images/bills-1-list.webp" alt="Open Bills" width="1600" height="1000" loading="lazy"></a>
+      </li>
+    </ol>
+    <h3 class="what-if">If something goes wrong</h3>
+    <ul class="edges">
+      <li>
+        <a class="pic" href="images/bills-x-not-found.webp"><img src="images/bills-x-not-found.webp" alt="&quot;No bill matches&quot;" width="1600" height="1000" loading="lazy"></a>
+        <h4>"No bill matches"</h4><p>Check the number and press <b>All</b>. Each counter shows only its own bills.</p>
+      </li>
+      <li>
+        <a class="pic" href="images/bills-x-reprint.webp"><img src="images/bills-x-reprint.webp" alt="You pressed Ctrl+P on the Billing page" width="1600" height="1000" loading="lazy"></a>
+        <h4>You pressed <kbd>Ctrl+P</kbd> on the Billing page</h4><p>Here you must type the whole number, such as C1/2627/0001.</p>
+      </li>
+    </ul>
+  </details>
+  <details id="unpaid">
+    <summary>A bill was not paid. How do I take the money now?</summary>
+    <ol class="steps">
+      <li>
+        <div><h3>Open <b>Bills</b> and press <b>Not paid</b></h3><p>Click the bill. If it says <b>On khata</b>, take the money on the <b>Customers</b> page.</p></div>
+        <a class="pic" href="images/bills-2-unpaid.webp"><img src="images/bills-2-unpaid.webp" alt="Open Bills and press Not paid" width="1600" height="1000" loading="lazy"></a>
+      </li>
+      <li>
+        <div><h3>Press <b>Take payment</b></h3><p>Type the amount and press <b>Confirm payment</b>.</p></div>
+        <a class="pic" href="images/bills-3-payment.webp"><img src="images/bills-3-payment.webp" alt="Press Take payment" width="1600" height="1000" loading="lazy"></a>
+      </li>
+      <li>
+        <div><h3>Done</h3><p>The bill says <b>Paid</b>.</p></div>
+        <a class="pic" href="images/bills-4-paid.webp"><img src="images/bills-4-paid.webp" alt="Done" width="1600" height="1000" loading="lazy"></a>
+      </li>
+    </ol>
+  </details>
+  <details id="return-ask">
+    <summary>A customer wants to return something. What do I do?</summary>
+    <ol class="steps">
+      <li>
+        <div><h3>Ask a manager or the owner</h3><p>Counter staff can see and print the bill, but cannot take goods back.</p></div>
+        <a class="pic" href="images/returns-x-cashier.webp"><img src="images/returns-x-cashier.webp" alt="Ask a manager or the owner" width="1600" height="1000" loading="lazy"></a>
+      </li>
+    </ol>
+  </details>
+
+  <h2 class="group">Cash drawer and sign in</h2>
+  <details id="shift">
+    <summary>How do I open and close my shift?</summary>
+    <ol class="steps">
+      <li>
+        <div><h3>At the start, press <b>Open shift</b></h3><p>Count the drawer and type the amount.</p></div>
+        <a class="pic" href="images/shift-1-open.webp"><img src="images/shift-1-open.webp" alt="At the start, press Open shift" width="1600" height="1000" loading="lazy"></a>
+      </li>
+      <li>
+        <div><h3>At the end, press <b>Close shift</b></h3><p>Count the drawer again and type the amount. Write a note if some cash is missing.</p></div>
+        <a class="pic" href="images/shift-3-count.webp"><img src="images/shift-3-count.webp" alt="At the end, press Close shift" width="1600" height="1000" loading="lazy"></a>
+      </li>
+      <li>
+        <div><h3>Press <b>Yes, close it</b></h3><p>You cannot open the same shift again.</p></div>
+        <a class="pic" href="images/shift-4-sure.webp"><img src="images/shift-4-sure.webp" alt="Press Yes, close it" width="1600" height="1000" loading="lazy"></a>
+      </li>
+      <li>
+        <div><h3>See the difference</h3><p>Billcraft shows what should be in the drawer and what you counted.</p></div>
+        <a class="pic" href="images/shift-5-closed.webp"><img src="images/shift-5-closed.webp" alt="See the difference" width="1600" height="1000" loading="lazy"></a>
+      </li>
+    </ol>
+    <h3 class="what-if">If something goes wrong</h3>
+    <ul class="edges">
+      <li>
+        <a class="pic" href="images/shift-x-other.webp"><img src="images/shift-x-other.webp" alt="&quot;Another user&#x27;s shift is open&quot;" width="1600" height="1000" loading="lazy"></a>
+        <h4>"Another user's shift is open"</h4><p>Press <b>Close shift</b> and count the drawer. Then open your own.</p>
+      </li>
+    </ul>
+  </details>
+  <details id="cannot-sign-in">
+    <summary>I cannot sign in. What do I do?</summary>
+    <ol class="steps">
+      <li>
+        <div><h3>Check your login and PIN</h3><p>One of them is wrong. Type both again.</p></div>
+        <a class="pic" href="images/signin-x-wrong.webp"><img src="images/signin-x-wrong.webp" alt="Check your login and PIN" width="1600" height="1000" loading="lazy"></a>
+      </li>
+      <li>
+        <div><h3>Wait 15 minutes</h3><p>Five wrong tries lock your login. The page shows when you can try again.</p></div>
+        <a class="pic" href="images/signin-x-locked.webp"><img src="images/signin-x-locked.webp" alt="Wait 15 minutes" width="1600" height="1000" loading="lazy"></a>
+      </li>
+      <li>
+        <div><h3>Forgot your PIN?</h3><p>Ask the owner or a manager. They can give you a new one.</p></div>
+        <a class="pic" href="images/signin-1-login.webp"><img src="images/signin-1-login.webp" alt="Forgot your PIN?" width="1600" height="1000" loading="lazy"></a>
+      </li>
+    </ol>
+  </details>
+  <details id="my-pin">
+    <summary>How do I change my own PIN?</summary>
+    <ol class="steps">
+      <li>
+        <div><h3>Press ☰, then <b>Change my PIN or password</b></h3><p>Type the old one, then the new one twice.</p></div>
+        <a class="pic" href="images/settings-3-password.webp"><img src="images/settings-3-password.webp" alt="Press ☰, then Change my PIN or password" width="1600" height="1000" loading="lazy"></a>
+      </li>
+    </ol>
+  </details>
+
+  <h2 class="group">Help</h2>
+  <details id="words">
+    <summary>What do words like HSN and UTR mean?</summary>
+    <ol class="steps">
+      <li>
+        <div><h3>Press <kbd>F1</kbd></h3><p>A list of words opens on the right.</p></div>
+        <a class="pic" href="images/settings-4-terms.webp"><img src="images/settings-4-terms.webp" alt="Press F1" width="1600" height="1000" loading="lazy"></a>
+      </li>
+    </ol>
+  </details>
+  <details id="dark">
+    <summary>How do I make the screen dark?</summary>
+    <ol class="steps">
+      <li>
+        <div><h3>Press the moon at the top</h3><p>Press the sun to make it light again.</p></div>
+        <a class="pic" href="images/signin-4-dark.webp"><img src="images/signin-4-dark.webp" alt="Press the moon at the top" width="1600" height="1000" loading="lazy"></a>
+      </li>
+    </ol>
+  </details>
+
+  <h2 class="group" id="keys">Quick keys</h2>
+  <section>
+    <p class="intro">You can do everything with the mouse. These keys are faster.</p>
+    <table>
+      <tr><th scope="row"><kbd>F3</kbd></th><td>Find an item by name</td></tr>
+      <tr><th scope="row"><kbd>F4</kbd></th><td>Add a customer</td></tr>
+      <tr><th scope="row"><kbd>F6</kbd></th><td>Give a discount</td></tr>
+      <tr><th scope="row"><kbd>F8</kbd></th><td>Hold the bill</td></tr>
+      <tr><th scope="row"><kbd>F9</kbd></th><td>Open held bills</td></tr>
+      <tr><th scope="row"><kbd>F10</kbd></th><td>Pay</td></tr>
+      <tr><th scope="row"><kbd>F12</kbd></th><td>Sign out</td></tr>
+      <tr><th scope="row"><kbd>F1</kbd></th><td>What the words mean</td></tr>
+      <tr><th scope="row"><kbd>Delete</kbd></th><td>Remove the selected item</td></tr>
+      <tr><th scope="row"><kbd>Ctrl+Z</kbd></th><td>Undo</td></tr>
+      <tr><th scope="row"><kbd>Ctrl+P</kbd></th><td>Print a bill again</td></tr>
+      <tr><th scope="row"><kbd>Esc</kbd></th><td>Close a box</td></tr>
+    </table>
+  </section>
+</main>
+</body>
+</html>
