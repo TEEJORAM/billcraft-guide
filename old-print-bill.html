@@ -7,9 +7,20 @@
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<main class="narrow">
-  <p class="home"><a href="old.html">← All work</a></p>
-  <p class="count">Old bills</p>
+<header class="top">
+  <a class="brand" href="index.html"><b>B</b> Billcraft guide</a>
+  <nav><a href="new.html">New customer</a><a href="old.html" aria-current="true">Old customer</a></nav>
+</header>
+<aside>
+  <h2>Old bills</h2>
+  <ol>
+    <li><a href="old-find-bill.html">Find an old bill</a></li>
+    <li><a href="old-print-bill.html" aria-current="page">Print a bill again, or make a PDF</a></li>
+    <li><a href="old-unpaid-bill.html">Take payment for an unpaid bill</a></li>
+  </ol>
+</aside>
+<main>
+  <p class="where"><a href="old.html">Old customer</a> <a href="old.html#bills">Old bills</a></p>
   <h1>Print a bill again, or make a PDF</h1>
   <p class="lead">For a customer who lost the bill.</p>
   <p class="who">For everyone</p>
@@ -31,14 +42,15 @@
   <section class="wrong">
     <h2>If something goes wrong</h2>
     <dl>
-      <dt>"There is no bill with this number"</dt><dd>You pressed <kbd>Ctrl+P</kbd> on Billing. Here you must type the whole number, such as C1/2627/0001.
+      <div><dt>"There is no bill with this number"</dt><dd>You pressed <kbd>Ctrl+P</kbd> on Billing. Here you must type the whole number, such as C1/2627/0001.</dd><dd class="see">
     <a class="shot" style="--x:505;--y:255;--w:590;--h:489" href="images/bills-x-reprint.webp"><img src="images/bills-x-reprint.webp" alt="&quot;There is no bill with this number&quot;" loading="lazy"></a>
-      </dd>
-      <dt>Nothing prints</dt><dd>Check that the printer is on and has paper. The owner can check the <a href="old-printer.html">printer settings</a>.</dd>
+      </dd></div>
+      <div><dt>Nothing prints</dt><dd>Check that the printer is on and has paper. The owner can check the <a href="old-printer.html">printer settings</a>.</dd></div>
     </dl>
   </section>
 
-  <nav class="turn"><a href="old.html">← All work</a><a class="go" href="old-unpaid-bill.html">Next: Take payment for an unpaid bill</a></nav>
+  <nav class="turn"><a href="old.html">All work</a><a class="go" href="old-unpaid-bill.html">Next: Take payment for an unpaid bill</a></nav>
 </main>
+<footer>Billcraft beta 0.1.0. The shop, people and numbers in the pictures are made up.</footer>
 </body>
 </html>

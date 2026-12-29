@@ -7,9 +7,19 @@
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<main class="narrow">
-  <p class="home"><a href="old.html">← All work</a></p>
-  <p class="count">Cash drawer (shift)</p>
+<header class="top">
+  <a class="brand" href="index.html"><b>B</b> Billcraft guide</a>
+  <nav><a href="new.html">New customer</a><a href="old.html" aria-current="true">Old customer</a></nav>
+</header>
+<aside>
+  <h2>Cash drawer (shift)</h2>
+  <ol>
+    <li><a href="old-shift-open.html" aria-current="page">Open your shift</a></li>
+    <li><a href="old-shift-close.html">Close your shift</a></li>
+  </ol>
+</aside>
+<main>
+  <p class="where"><a href="old.html">Old customer</a> <a href="old.html#shift">Cash drawer (shift)</a></p>
   <h1>Open your shift</h1>
   <p class="lead">Count the cash before you start, so you can check it at the end.</p>
   <p class="who">For everyone</p>
@@ -32,13 +42,14 @@
   <section class="wrong">
     <h2>If something goes wrong</h2>
     <dl>
-      <dt>"Another user's shift is open"</dt><dd>Press <b>Close shift</b> and count the drawer. Then open your own.
+      <div><dt>"Another user's shift is open"</dt><dd>Press <b>Close shift</b> and count the drawer. Then open your own.</dd><dd class="see">
     <a class="shot" style="--x:0;--y:90;--w:1100;--h:205" href="images/shift-x-other.webp"><img src="images/shift-x-other.webp" alt="&quot;Another user's shift is open&quot;" loading="lazy"></a>
-      </dd>
+      </dd></div>
     </dl>
   </section>
 
-  <nav class="turn"><a href="old.html">← All work</a><a class="go" href="old-shift-close.html">Next: Close your shift</a></nav>
+  <nav class="turn"><a href="old.html">All work</a><a class="go" href="old-shift-close.html">Next: Close your shift</a></nav>
 </main>
+<footer>Billcraft beta 0.1.0. The shop, people and numbers in the pictures are made up.</footer>
 </body>
 </html>

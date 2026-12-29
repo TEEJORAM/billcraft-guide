@@ -7,9 +7,23 @@
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<main class="narrow">
-  <p class="home"><a href="old.html">← All work</a></p>
-  <p class="count">Customers and khata</p>
+<header class="top">
+  <a class="brand" href="index.html"><b>B</b> Billcraft guide</a>
+  <nav><a href="new.html">New customer</a><a href="old.html" aria-current="true">Old customer</a></nav>
+</header>
+<aside>
+  <h2>Customers and khata</h2>
+  <ol>
+    <li><a href="old-customer-add.html">Add a customer</a></li>
+    <li><a href="old-customer-edit.html" aria-current="page">Change a customer's details</a></li>
+    <li><a href="old-khata-who-owes.html">See who owes you money</a></li>
+    <li><a href="old-khata-payment.html">Take a khata payment</a></li>
+    <li><a href="old-khata-limit.html">Set a khata limit</a></li>
+    <li><a href="old-khata-write-off.html">Clear a khata that will never be paid</a></li>
+  </ol>
+</aside>
+<main>
+  <p class="where"><a href="old.html">Old customer</a> <a href="old.html#khata">Customers and khata</a></p>
   <h1>Change a customer's details</h1>
   <p class="lead">For a new phone number, address or GST number.</p>
   <p class="who">For the owner and managers</p>
@@ -35,7 +49,8 @@
     <p>Old bills keep the details they were made with.</p>
   </section>
 
-  <nav class="turn"><a href="old.html">← All work</a><a class="go" href="old-khata-who-owes.html">Next: See who owes you money</a></nav>
+  <nav class="turn"><a href="old.html">All work</a><a class="go" href="old-khata-who-owes.html">Next: See who owes you money</a></nav>
 </main>
+<footer>Billcraft beta 0.1.0. The shop, people and numbers in the pictures are made up.</footer>
 </body>
 </html>

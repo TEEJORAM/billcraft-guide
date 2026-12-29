@@ -7,9 +7,20 @@
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<main class="narrow">
-  <p class="home"><a href="old.html">← All work</a></p>
-  <p class="count">Items and stock</p>
+<header class="top">
+  <a class="brand" href="index.html"><b>B</b> Billcraft guide</a>
+  <nav><a href="new.html">New customer</a><a href="old.html" aria-current="true">Old customer</a></nav>
+</header>
+<aside>
+  <h2>Items and stock</h2>
+  <ol>
+    <li><a href="old-item-add.html">Add a new item</a></li>
+    <li><a href="old-item-find.html" aria-current="page">Find an item and see its stock</a></li>
+    <li><a href="old-stock-correct.html">Correct the stock</a></li>
+  </ol>
+</aside>
+<main>
+  <p class="where"><a href="old.html">Old customer</a> <a href="old.html#items">Items and stock</a></p>
   <h1>Find an item and see its stock</h1>
   <p class="lead">See the price, the tax and how many are left.</p>
   <p class="who">For the owner and managers</p>
@@ -31,13 +42,14 @@
   <section class="wrong">
     <h2>If something goes wrong</h2>
     <dl>
-      <dt>"No item matches"</dt><dd>Check the spelling, or type fewer letters.
+      <div><dt>"No item matches"</dt><dd>Check the spelling, or type fewer letters.</dd><dd class="see">
     <a class="shot" style="--x:16;--y:86;--w:928;--h:335" href="images/items-x-none.webp"><img src="images/items-x-none.webp" alt="&quot;No item matches&quot;" loading="lazy"></a>
-      </dd>
+      </dd></div>
     </dl>
   </section>
 
-  <nav class="turn"><a href="old.html">← All work</a><a class="go" href="old-stock-correct.html">Next: Correct the stock</a></nav>
+  <nav class="turn"><a href="old.html">All work</a><a class="go" href="old-stock-correct.html">Next: Correct the stock</a></nav>
 </main>
+<footer>Billcraft beta 0.1.0. The shop, people and numbers in the pictures are made up.</footer>
 </body>
 </html>

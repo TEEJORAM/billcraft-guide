@@ -7,9 +7,22 @@
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<main class="narrow">
-  <p class="home"><a href="old.html">← All work</a></p>
-  <p class="count">Buy from suppliers</p>
+<header class="top">
+  <a class="brand" href="index.html"><b>B</b> Billcraft guide</a>
+  <nav><a href="new.html">New customer</a><a href="old.html" aria-current="true">Old customer</a></nav>
+</header>
+<aside>
+  <h2>Buy from suppliers</h2>
+  <ol>
+    <li><a href="old-supplier.html">Add or change a supplier</a></li>
+    <li><a href="old-purchase.html" aria-current="page">Enter goods you bought</a></li>
+    <li><a href="old-purchase-no-bill.html">Goods came before the bill</a></li>
+    <li><a href="old-purchase-cancel.html">Cancel a supplier's bill you entered wrongly</a></li>
+    <li><a href="old-supplier-pay.html">See what you owe and pay a supplier</a></li>
+  </ol>
+</aside>
+<main>
+  <p class="where"><a href="old.html">Old customer</a> <a href="old.html#purchases">Buy from suppliers</a></p>
   <h1>Enter goods you bought</h1>
   <p class="lead">Copy the supplier's bill. The stock goes up when you save.</p>
   <p class="who">For the owner and managers</p>
@@ -23,21 +36,21 @@
   </section>
 
   <section class="part">
-    <a class="shot" style="--x:40;--y:95;--w:1080;--h:525" href="images/purchases-3-new.webp"><img src="images/purchases-3-new.webp" alt="Enter goods you bought" loading="lazy"><i style="--a:57;--b:185;--c:351;--d:84"><b>3</b></i></a>
+    <a class="shot" style="--x:24;--y:95;--w:1096;--h:525" href="images/purchases-3-new.webp"><img src="images/purchases-3-new.webp" alt="Enter goods you bought" loading="lazy"><i style="--a:57;--b:185;--c:351;--d:84"><b>3</b></i></a>
     <ol class="do" start="3" style="counter-reset:do 2">
       <li>Press here to choose the supplier.</li>
     </ol>
   </section>
 
   <section class="part">
-    <a class="shot" style="--x:364;--y:276;--w:871;--h:447" href="images/purchases-2-choose.webp"><img src="images/purchases-2-choose.webp" alt="Enter goods you bought" loading="lazy"><i style="--a:400;--b:475;--c:800;--d:50"><b>4</b></i></a>
+    <a class="shot" style="--x:364;--y:276;--w:871;--h:447" href="images/purchases-2-choose.webp"><img src="images/purchases-2-choose.webp" alt="Enter goods you bought" loading="lazy"><i style="--a:400;--b:550;--c:800;--d:48"><b>4</b></i></a>
     <ol class="do" start="4" style="counter-reset:do 3">
       <li>Double-click the name. If the supplier is new, press <b>New supplier</b>.</li>
     </ol>
   </section>
 
   <section class="part">
-    <a class="shot" style="--x:40;--y:95;--w:1080;--h:525" href="images/purchases-3-new.webp"><img src="images/purchases-3-new.webp" alt="Enter goods you bought" loading="lazy"><i style="--a:428;--b:180;--c:487;--d:89"><b>5</b></i><i class="in" style="--a:57;--b:511;--c:1045;--d:89"><b>6</b></i><i style="--a:519;--b:408;--c:295;--d:89"><b>7</b></i></a>
+    <a class="shot" style="--x:24;--y:95;--w:1096;--h:525" href="images/purchases-3-new.webp"><img src="images/purchases-3-new.webp" alt="Enter goods you bought" loading="lazy"><i style="--a:428;--b:180;--c:487;--d:89"><b>5</b></i><i class="in" style="--a:57;--b:511;--c:1045;--d:89"><b>6</b></i><i style="--a:519;--b:408;--c:295;--d:89"><b>7</b></i></a>
     <ol class="do" start="5" style="counter-reset:do 4">
       <li>Type the bill number and the date.</li>
       <li>Scan the item, or type its name.</li>
@@ -61,16 +74,17 @@
   <section class="wrong">
     <h2>If something goes wrong</h2>
     <dl>
-      <dt>"This supplier bill is already recorded"</dt><dd>You entered this bill before. Do not enter it again.
+      <div><dt>"This supplier bill is already recorded"</dt><dd>You entered this bill before. Do not enter it again.</dd><dd class="see">
     <a class="shot" style="--x:1145;--y:165;--w:414;--h:640" href="images/purchases-x-duplicate.webp"><img src="images/purchases-x-duplicate.webp" alt="&quot;This supplier bill is already recorded&quot;" loading="lazy"></a>
-      </dd>
-      <dt>Billcraft asks before you leave the page</dt><dd>The purchase is not saved. Press <b>Cancel</b> to stay on the page.
+      </dd></div>
+      <div><dt>Billcraft asks before you leave the page</dt><dd>The purchase is not saved. Press <b>Cancel</b> to stay on the page.</dd><dd class="see">
     <a class="shot" style="--x:621;--y:416;--w:358;--h:169" href="images/purchases-x-leave.webp"><img src="images/purchases-x-leave.webp" alt="Billcraft asks before you leave the page" loading="lazy"></a>
-      </dd>
+      </dd></div>
     </dl>
   </section>
 
-  <nav class="turn"><a href="old.html">← All work</a><a class="go" href="old-purchase-no-bill.html">Next: Goods came before the bill</a></nav>
+  <nav class="turn"><a href="old.html">All work</a><a class="go" href="old-purchase-no-bill.html">Next: Goods came before the bill</a></nav>
 </main>
+<footer>Billcraft beta 0.1.0. The shop, people and numbers in the pictures are made up.</footer>
 </body>
 </html>

@@ -7,9 +7,25 @@
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<main class="narrow">
-  <p class="home"><a href="old.html">← All work</a></p>
-  <p class="count">Printer, backup and sign in</p>
+<header class="top">
+  <a class="brand" href="index.html"><b>B</b> Billcraft guide</a>
+  <nav><a href="new.html">New customer</a><a href="old.html" aria-current="true">Old customer</a></nav>
+</header>
+<aside>
+  <h2>Printer, backup and sign in</h2>
+  <ol>
+    <li><a href="old-printer.html">Set up the printer</a></li>
+    <li><a href="old-backup.html" aria-current="page">Make a backup</a></li>
+    <li><a href="old-restore.html">Bring back your data from a backup</a></li>
+    <li><a href="old-change-pin.html">Change your own PIN or password</a></li>
+    <li><a href="old-forgot-password.html">You forgot the owner password</a></li>
+    <li><a href="old-recovery-codes.html">Make new recovery codes</a></li>
+    <li><a href="old-sign-in-problem.html">You cannot sign in</a></li>
+    <li><a href="old-screen-help.html">Dark screen, and what the words mean</a></li>
+  </ol>
+</aside>
+<main>
+  <p class="where"><a href="old.html">Old customer</a> <a href="old.html#settings">Printer, backup and sign in</a></p>
   <h1>Make a backup</h1>
   <p class="lead">Billcraft makes one every day. Make your own copy too.</p>
   <p class="who">For the owner and managers</p>
@@ -29,16 +45,22 @@
     <p>If the PC breaks or is lost, the backups on it are lost too.</p>
   </section>
 
+  <section>
+    <h2>The folder name on your PC</h2>
+    <p>On Windows it looks like D:\Billcraft\Backups. The folder in this picture is from another kind of PC.</p>
+  </section>
+
   <section class="wrong">
     <h2>If something goes wrong</h2>
     <dl>
-      <dt>"The backup folder does not exist"</dt><dd>Check the folder name, or plug in the USB drive.
+      <div><dt>"The backup folder does not exist"</dt><dd>Check the folder name, or plug in the USB drive.</dd><dd class="see">
     <a class="shot" style="--x:0;--y:935;--w:620;--h:62" href="images/backups-x-folder.webp"><img src="images/backups-x-folder.webp" alt="&quot;The backup folder does not exist&quot;" loading="lazy"></a>
-      </dd>
+      </dd></div>
     </dl>
   </section>
 
-  <nav class="turn"><a href="old.html">← All work</a><a class="go" href="old-restore.html">Next: Bring back your data from a backup</a></nav>
+  <nav class="turn"><a href="old.html">All work</a><a class="go" href="old-restore.html">Next: Bring back your data from a backup</a></nav>
 </main>
+<footer>Billcraft beta 0.1.0. The shop, people and numbers in the pictures are made up.</footer>
 </body>
 </html>

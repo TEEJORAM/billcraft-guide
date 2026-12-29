@@ -7,9 +7,26 @@
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<main class="narrow">
-  <p class="home"><a href="old.html">← All work</a></p>
-  <p class="count">Staff and counters</p>
+<header class="top">
+  <a class="brand" href="index.html"><b>B</b> Billcraft guide</a>
+  <nav><a href="new.html">New customer</a><a href="old.html" aria-current="true">Old customer</a></nav>
+</header>
+<aside>
+  <h2>Staff and counters</h2>
+  <ol>
+    <li><a href="old-staff-add.html">Add a staff member</a></li>
+    <li><a href="old-staff-add-signin.html">Add a staff member from the sign-in page</a></li>
+    <li><a href="old-staff-change.html">Change a name or account type</a></li>
+    <li><a href="old-staff-pin.html">Give a new PIN to a person who forgot it</a></li>
+    <li><a href="old-staff-stop.html">Stop the login of a person who left</a></li>
+    <li><a href="old-staff-back.html">Let a person back in</a></li>
+    <li><a href="old-counter-add.html" aria-current="page">Add a counter</a></li>
+    <li><a href="old-counter-change.html">Rename or close a counter</a></li>
+    <li><a href="old-counter-this-pc.html">Change the counter of this PC</a></li>
+  </ol>
+</aside>
+<main>
+  <p class="where"><a href="old.html">Old customer</a> <a href="old.html#staff">Staff and counters</a></p>
   <h1>Add a counter</h1>
   <p class="lead">Each billing counter has its own bill numbers.</p>
   <p class="who">For the owner only</p>
@@ -40,13 +57,14 @@
   <section class="wrong">
     <h2>If something goes wrong</h2>
     <dl>
-      <dt>"The code is already used"</dt><dd>Choose another code.
+      <div><dt>"The code is already used"</dt><dd>Choose another code.</dd><dd class="see">
     <a class="shot" style="--x:469;--y:244;--w:663;--h:512" href="images/counters-x-code.webp"><img src="images/counters-x-code.webp" alt="&quot;The code is already used&quot;" loading="lazy"></a>
-      </dd>
+      </dd></div>
     </dl>
   </section>
 
-  <nav class="turn"><a href="old.html">← All work</a><a class="go" href="old-counter-change.html">Next: Rename or close a counter</a></nav>
+  <nav class="turn"><a href="old.html">All work</a><a class="go" href="old-counter-change.html">Next: Rename or close a counter</a></nav>
 </main>
+<footer>Billcraft beta 0.1.0. The shop, people and numbers in the pictures are made up.</footer>
 </body>
 </html>

@@ -7,16 +7,50 @@
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<main class="narrow">
-  <h1>Billcraft guide</h1>
-  <p class="lead">Which one are you?</p>
-
-  <div class="cards">
-    <a class="card" href="new.html"><b>New customer</b><span>Start here. 16 steps, from creating your account to your first bill and backup.</span></a>
-    <a class="card" href="old.html"><b>Old customer</b><span>You already use Billcraft. 59 short pages, one for each work in your shop.</span></a>
+<header class="top">
+  <a class="brand" href="index.html"><b>B</b> Billcraft guide</a>
+  <nav><a href="new.html">New customer</a><a href="old.html">Old customer</a></nav>
+</header>
+<main class="index">
+  <div class="hero">
+    <div>
+      <h1>How to use Billcraft</h1>
+      <p class="lead">Short steps and real pictures for every job in your shop.</p>
+      <p class="pick"><a class="go" href="new.html">I am a new customer</a> <a href="old.html">I already use Billcraft</a></p>
+    </div>
+    <picture><source srcset="images/signin-4-dark.webp" media="(prefers-color-scheme: dark)"><img src="images/cash-4-changed.webp" alt="The Billing page of Billcraft" width="1600" height="1000"></picture>
   </div>
 
-  <p class="hint">Beta version 0.1.0. Pictures taken on 29 December 2026. The shop, people and numbers in them are made up. Folders in the pictures look like /home/shop. On Windows they look like D:\Billcraft.</p>
+  <div class="two">
+    <section>
+      <h2><a href="new.html">New customer</a></h2>
+      <p>Set up your shop and make your first bill, in 16 steps.</p>
+      <ol>
+      <li><a href="new-01-get-ready.html">Set up your shop</a></li>
+      <li><a href="new-06-account-types.html">Get everything in place</a></li>
+      <li><a href="new-12-sign-in.html">Your first day at the counter</a></li>
+      <li><a href="new-16-first-backup.html">Keep your data safe</a></li>
+      </ol>
+    </section>
+    <section>
+      <h2><a href="old.html">Old customer</a></h2>
+      <p>Find any daily work. Each one has its own short page.</p>
+      <ul>
+      <li><a href="old.html#billing">Make a bill</a></li>
+      <li><a href="old.html#payment">Take payment</a></li>
+      <li><a href="old.html#bills">Old bills</a></li>
+      <li><a href="old.html#returns">Returns and wrong bills</a></li>
+      <li><a href="old.html#khata">Customers and khata</a></li>
+      <li><a href="old.html#items">Items and stock</a></li>
+      <li><a href="old.html#purchases">Buy from suppliers</a></li>
+      <li><a href="old.html#shift">Cash drawer (shift)</a></li>
+      <li><a href="old.html#reports">Reports and GST</a></li>
+      <li><a href="old.html#staff">Staff and counters</a></li>
+      <li><a href="old.html#settings">Printer, backup and sign in</a></li>
+      </ul>
+    </section>
+  </div>
 </main>
+<footer>Billcraft beta 0.1.0. The shop, people and numbers in the pictures are made up.</footer>
 </body>
 </html>

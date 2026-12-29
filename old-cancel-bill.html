@@ -7,9 +7,21 @@
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<main class="narrow">
-  <p class="home"><a href="old.html">← All work</a></p>
-  <p class="count">Returns and wrong bills</p>
+<header class="top">
+  <a class="brand" href="index.html"><b>B</b> Billcraft guide</a>
+  <nav><a href="new.html">New customer</a><a href="old.html" aria-current="true">Old customer</a></nav>
+</header>
+<aside>
+  <h2>Returns and wrong bills</h2>
+  <ol>
+    <li><a href="old-return-goods.html">Take goods back and give a refund</a></li>
+    <li><a href="old-return-khata.html">Take back goods sold on khata</a></li>
+    <li><a href="old-refund-later.html">Finish a refund that was left open</a></li>
+    <li><a href="old-cancel-bill.html" aria-current="page">Cancel a wrong bill</a></li>
+  </ol>
+</aside>
+<main>
+  <p class="where"><a href="old.html">Old customer</a> <a href="old.html#returns">Returns and wrong bills</a></p>
   <h1>Cancel a wrong bill</h1>
   <p class="lead">Only a bill that is not paid can be cancelled. You cannot undo this.</p>
   <p class="who">For the owner and managers</p>
@@ -38,13 +50,14 @@
   <section class="wrong">
     <h2>If something goes wrong</h2>
     <dl>
-      <dt>"This bill has payments"</dt><dd>A paid bill cannot be cancelled. <a href="old-return-goods.html">Take the goods back</a> and give the money back instead.
+      <div><dt>"This bill has payments"</dt><dd>A paid bill cannot be cancelled. <a href="old-return-goods.html">Take the goods back</a> and give the money back instead.</dd><dd class="see">
     <a class="shot" style="--x:505;--y:253;--w:590;--h:494" href="images/bills-x-cancel-paid.webp"><img src="images/bills-x-cancel-paid.webp" alt="&quot;This bill has payments&quot;" loading="lazy"></a>
-      </dd>
+      </dd></div>
     </dl>
   </section>
 
-  <nav class="turn"><a href="old.html">← All work</a></nav>
+  <nav class="turn"><a href="old.html">All work</a></nav>
 </main>
+<footer>Billcraft beta 0.1.0. The shop, people and numbers in the pictures are made up.</footer>
 </body>
 </html>

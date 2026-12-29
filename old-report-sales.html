@@ -7,9 +7,22 @@
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<main class="narrow">
-  <p class="home"><a href="old.html">← All work</a></p>
-  <p class="count">Reports and GST</p>
+<header class="top">
+  <a class="brand" href="index.html"><b>B</b> Billcraft guide</a>
+  <nav><a href="new.html">New customer</a><a href="old.html" aria-current="true">Old customer</a></nav>
+</header>
+<aside>
+  <h2>Reports and GST</h2>
+  <ol>
+    <li><a href="old-report-day.html">See today's sales</a></li>
+    <li><a href="old-report-sales.html" aria-current="page">See sales for any dates</a></li>
+    <li><a href="old-report-stock.html">See what your stock is worth</a></li>
+    <li><a href="old-report-gst.html">See how much GST you collected</a></li>
+    <li><a href="old-report-gstr1.html">Make the GSTR-1 file</a></li>
+  </ol>
+</aside>
+<main>
+  <p class="where"><a href="old.html">Old customer</a> <a href="old.html#reports">Reports and GST</a></p>
   <h1>See sales for any dates</h1>
   <p class="lead">For a week, a month or a year.</p>
   <p class="who">For the owner and managers</p>
@@ -26,16 +39,17 @@
   <section class="wrong">
     <h2>If something goes wrong</h2>
     <dl>
-      <dt>"Nothing to show for these dates"</dt><dd>There were no bills on these dates.
+      <div><dt>"Nothing to show for these dates"</dt><dd>There were no bills on these dates.</dd><dd class="see">
     <a class="shot" style="--x:20;--y:95;--w:1020;--h:480" href="images/reports-x-empty.webp"><img src="images/reports-x-empty.webp" alt="&quot;Nothing to show for these dates&quot;" loading="lazy"></a>
-      </dd>
-      <dt>"This can't be before From"</dt><dd>The last day is before the first day. Change one of them.
+      </dd></div>
+      <div><dt>"This can't be before From"</dt><dd>The last day is before the first day. Change one of them.</dd><dd class="see">
     <a class="shot" style="--x:20;--y:95;--w:1020;--h:480" href="images/reports-x-range.webp"><img src="images/reports-x-range.webp" alt="&quot;This can't be before From&quot;" loading="lazy"></a>
-      </dd>
+      </dd></div>
     </dl>
   </section>
 
-  <nav class="turn"><a href="old.html">← All work</a><a class="go" href="old-report-stock.html">Next: See what your stock is worth</a></nav>
+  <nav class="turn"><a href="old.html">All work</a><a class="go" href="old-report-stock.html">Next: See what your stock is worth</a></nav>
 </main>
+<footer>Billcraft beta 0.1.0. The shop, people and numbers in the pictures are made up.</footer>
 </body>
 </html>

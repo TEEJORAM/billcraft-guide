@@ -7,9 +7,21 @@
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<main class="narrow">
-  <p class="home"><a href="old.html">← All work</a></p>
-  <p class="count">Returns and wrong bills</p>
+<header class="top">
+  <a class="brand" href="index.html"><b>B</b> Billcraft guide</a>
+  <nav><a href="new.html">New customer</a><a href="old.html" aria-current="true">Old customer</a></nav>
+</header>
+<aside>
+  <h2>Returns and wrong bills</h2>
+  <ol>
+    <li><a href="old-return-goods.html">Take goods back and give a refund</a></li>
+    <li><a href="old-return-khata.html">Take back goods sold on khata</a></li>
+    <li><a href="old-refund-later.html" aria-current="page">Finish a refund that was left open</a></li>
+    <li><a href="old-cancel-bill.html">Cancel a wrong bill</a></li>
+  </ol>
+</aside>
+<main>
+  <p class="where"><a href="old.html">Old customer</a> <a href="old.html#returns">Returns and wrong bills</a></p>
   <h1>Finish a refund that was left open</h1>
   <p class="lead">The goods came back, but the money was not given yet.</p>
   <p class="who">For the owner and managers</p>
@@ -30,7 +42,8 @@
     </ol>
   </section>
 
-  <nav class="turn"><a href="old.html">← All work</a><a class="go" href="old-cancel-bill.html">Next: Cancel a wrong bill</a></nav>
+  <nav class="turn"><a href="old.html">All work</a><a class="go" href="old-cancel-bill.html">Next: Cancel a wrong bill</a></nav>
 </main>
+<footer>Billcraft beta 0.1.0. The shop, people and numbers in the pictures are made up.</footer>
 </body>
 </html>
