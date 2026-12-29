@@ -51,6 +51,53 @@ th, td { text-align: left; padding: .45rem 1.25rem .45rem 0; border-top: 1px sol
 .known { background: var(--amber); }
 .known ul { margin: 0; padding-left: 1.2rem; }
 
+/* One workflow on a page */
+.narrow { max-width: 44rem; }
+.count { color: var(--soft); font-size: 1rem; }
+progress { display: block; width: 100%; height: .5rem; margin: .35rem 0 1.5rem; border: 0; border-radius: 1rem; overflow: hidden; background: var(--line); accent-color: var(--teal); appearance: none; }
+progress::-webkit-progress-bar { background: var(--line); }
+progress::-webkit-progress-value { background: var(--teal); }
+progress::-moz-progress-bar { background: var(--teal); }
+.who { margin-top: .4rem; color: var(--soft); font-size: 1rem; }
+section > h2 + * { margin-top: .75rem; }
+section ul { margin-bottom: 0; padding-left: 1.3rem; }
+section li + li { margin-top: .4rem; }
+.after { margin-top: 1rem; }
+.no { color: var(--soft); }
+.roles { width: 100%; font-size: 1rem; }
+.roles th, .roles td { padding-right: .5rem; }
+
+/* A close-up: x y w h is the part of the 1600 by 1000 picture to show.
+   Each mark's a b c d is its left, top, width and height in the same picture. */
+.shot { position: relative; display: block; overflow: hidden; aspect-ratio: var(--w) / var(--h); border: 1px solid var(--line); border-radius: .6rem; background: #f4f4f4; }
+.shot + .shot { margin-top: .8rem; }
+.shot img { position: absolute; width: calc(1600 / var(--w) * 100%); height: auto; left: calc(var(--x) / var(--w) * -100%); top: calc(var(--y) / var(--h) * -100%); max-width: none; }
+.shot i { position: absolute; left: calc((var(--a) - var(--x)) / var(--w) * 100%); top: calc((var(--b) - var(--y)) / var(--h) * 100%); width: calc(var(--c) / var(--w) * 100%); height: calc(var(--d) / var(--h) * 100%); outline: 3px solid #d6246e; outline-offset: 1px; border-radius: .4rem; }
+.do li::before { width: 1.8rem; height: 1.8rem; font: 700 1rem/1.8rem system-ui, "Segoe UI", Roboto, sans-serif; }
+.shot b { position: absolute; right: -.8rem; top: -.8rem; width: 1.5rem; height: 1.5rem; font: 700 .9rem/1.5rem system-ui, "Segoe UI", Roboto, sans-serif; }
+.shot .in b { right: .1rem; }
+.shot .low b { top: auto; bottom: -.8rem; }
+.do { list-style: none; margin: 1.1rem 0 0; padding: 0; }
+.do li { counter-increment: do; position: relative; padding: .1rem 0 .1rem 2.6rem; }
+.do li + li { margin-top: .75rem; }
+.do li::before { content: counter(do); position: absolute; left: 0; top: 0; }
+.do li::before, .shot b { border-radius: 50%; background: #d6246e; color: #fff; text-align: center; }
+.wrong { background: var(--amber); }
+dl { margin: 0; }
+dt { font-weight: 600; }
+dd { margin: 0; }
+dd + dt { margin-top: .9rem; }
+
+.turn { display: flex; justify-content: space-between; gap: .75rem; margin-top: 1.5rem; }
+.turn a { display: flex; align-items: center; min-height: 3.25rem; padding: .5rem 1.25rem; border: 2px solid var(--line); border-radius: .75rem; font-weight: 600; text-decoration: none; }
+.turn a:first-child { flex: none; }
+.turn .go { background: #0b6e63; border-color: #0b6e63; color: #fff; }
+.list { list-style: none; margin: .75rem 0 0; padding: 0; background: var(--paper); border-radius: 1rem; overflow: hidden; }
+.list li + li { border-top: 1px solid var(--line); }
+.list a { display: flex; align-items: center; gap: 1rem; min-height: 3.5rem; padding: .5rem 1.25rem; color: var(--ink); text-decoration: none; }
+.list a:hover b { color: var(--teal); }
+.list span { flex: none; width: 1.6rem; color: var(--teal); font-weight: 700; text-align: right; }
+
 @media (max-width: 48rem) {
   main { padding: 1.25rem .75rem 3rem; }
   h1 { font-size: 1.8rem; }
@@ -60,5 +107,6 @@ th, td { text-align: left; padding: .45rem 1.25rem .45rem 0; border-top: 1px sol
 /* Paper stays light. */
 @media print {
   :root { color-scheme: light; --ink: #17171b; --soft: #5a5a66; --line: #dedee3; --paper: #fff; --back: #f3f3f4; --teal: #0b6e63; --amber: #fdf3cf; }
-  .steps > li, .edges > li { break-inside: avoid; }
+  .steps > li, .edges > li, .part { break-inside: avoid; }
+  .turn { display: none; }
 }
