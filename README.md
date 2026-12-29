@@ -11,6 +11,7 @@ The shop, people and numbers in the pictures are made up.
 | `old.html` | Old customer: choose owner or counter |
 | `owner.html`, `counter.html` | Daily work, as questions that open |
 | `style.css`, `images/` | The look and the pictures |
+| `fonts/` | IBM Plex Sans, the app's font, unchanged from IBM's `@ibm/plex-sans` 2.0.0 (SIL Open Font License, `fonts/OFL.txt`) |
 | `project/` | Not part of the guide: BillCraft's design screens (`design/`) and pull request review pictures (`changes/<change-id>/`) |
 
 ## Add or change something
