@@ -7,10 +7,33 @@
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<main class="narrow">
-  <p class="home"><a href="new.html">All 16 steps</a></p>
-  <p class="count">Step 12 of 16</p>
-  <progress max="16" value="12" aria-label="Step 12 of 16"></progress>
+<header class="top">
+  <a class="brand" href="index.html"><b>B</b> Billcraft guide</a>
+  <nav><a href="new.html" aria-current="true">New customer</a><a href="old.html">Old customer</a></nav>
+</header>
+<aside>
+  <h2>New customer</h2>
+  <ol>
+    <li><a href="new-01-get-ready.html">Get ready</a></li>
+    <li><a href="new-02-create-account.html">Create the owner account</a></li>
+    <li><a href="new-03-recovery-codes.html">Keep your recovery codes</a></li>
+    <li><a href="new-04-gst-type.html">Choose your GST type</a></li>
+    <li><a href="new-05-shop-details.html">Fill in your shop</a></li>
+    <li><a href="new-06-account-types.html">Know the account types</a></li>
+    <li><a href="new-07-screen.html">Know the screen</a></li>
+    <li><a href="new-08-first-item.html">Add your first item</a></li>
+    <li><a href="new-09-printer.html">Set up the printer</a></li>
+    <li><a href="new-10-staff.html">Add your staff</a></li>
+    <li><a href="new-11-second-counter.html">Add a second counter</a></li>
+    <li><a href="new-12-sign-in.html" aria-current="page">Sign in</a></li>
+    <li><a href="new-13-open-shift.html">Open your shift</a></li>
+    <li><a href="new-14-first-bill.html">Make your first bill</a></li>
+    <li><a href="new-15-close-shift.html">Close your shift</a></li>
+    <li><a href="new-16-first-backup.html">Make your first backup</a></li>
+  </ol>
+</aside>
+<main>
+  <p class="where"><a href="new.html">New customer</a> Step 12 of 16</p>
   <h1>Sign in</h1>
   <p class="lead">The owner gives you a login and a PIN. Counter staff can start the guide from here.</p>
   <p class="who">For everyone who makes bills</p>
@@ -35,13 +58,14 @@
   <section class="wrong">
     <h2>If something goes wrong</h2>
     <dl>
-      <dt>"The login or the PIN or password is not right"</dt><dd>Check your login and type the PIN again.</dd>
-      <dt>"Sign-in is locked"</dt><dd>Five wrong tries lock the login. Wait 15 minutes.</dd>
-      <dt>You forgot your PIN</dt><dd>Ask the owner or a manager to give you a new one.</dd>
+      <div><dt>"The login or the PIN or password is not right"</dt><dd>Check your login and type the PIN again.</dd></div>
+      <div><dt>"Sign-in is locked"</dt><dd>Five wrong tries lock the login. Wait 15 minutes.</dd></div>
+      <div><dt>You forgot your PIN</dt><dd>Ask the owner or a manager to give you a new one.</dd></div>
     </dl>
   </section>
 
   <nav class="turn"><a href="new-11-second-counter.html">← Back</a><a class="go" href="new-13-open-shift.html">Next: Open your shift</a></nav>
 </main>
+<footer>Billcraft beta 0.1.0. The shop, people and numbers in the pictures are made up.</footer>
 </body>
 </html>

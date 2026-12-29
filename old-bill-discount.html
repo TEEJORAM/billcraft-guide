@@ -7,9 +7,27 @@
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<main class="narrow">
-  <p class="home"><a href="old.html">← All work</a></p>
-  <p class="count">Make a bill</p>
+<header class="top">
+  <a class="brand" href="index.html"><b>B</b> Billcraft guide</a>
+  <nav><a href="new.html">New customer</a><a href="old.html" aria-current="true">Old customer</a></nav>
+</header>
+<aside>
+  <h2>Make a bill</h2>
+  <ol>
+    <li><a href="old-bill-cash.html">Make a cash bill</a></li>
+    <li><a href="old-bill-find-item.html">Find an item by name</a></li>
+    <li><a href="old-bill-change-line.html">Change or remove an item on the bill</a></li>
+    <li><a href="old-bill-serial.html">Sell a phone or other item with a serial number</a></li>
+    <li><a href="old-bill-weight.html">Sell loose goods by weight</a></li>
+    <li><a href="old-bill-batch.html">Sell medicine or other items with batches</a></li>
+    <li><a href="old-bill-customer.html">Put a customer on the bill</a></li>
+    <li><a href="old-bill-discount.html" aria-current="page">Give a discount on the whole bill</a></li>
+    <li><a href="old-bill-hold.html">Hold a bill and bring it back</a></li>
+    <li><a href="old-bill-discard.html">Throw away a bill</a></li>
+  </ol>
+</aside>
+<main>
+  <p class="where"><a href="old.html">Old customer</a> <a href="old.html#billing">Make a bill</a></p>
   <h1>Give a discount on the whole bill</h1>
   <p class="lead">Give a percent or an amount in rupees.</p>
   <p class="who">For everyone</p>
@@ -38,13 +56,14 @@
   <section class="wrong">
     <h2>If something goes wrong</h2>
     <dl>
-      <dt>"You do not have permission" when you take the payment</dt><dd>A cashier can give up to 10%. For more, ask a manager.
+      <div><dt>"You do not have permission" when you take the payment</dt><dd>A cashier can give up to 10%. For more, ask a manager.</dd><dd class="see">
     <a class="shot" style="--x:386;--y:32;--w:828;--h:937" href="images/hold-x-discount-limit.webp"><img src="images/hold-x-discount-limit.webp" alt="&quot;You do not have permission&quot; when you take the payment" loading="lazy"></a>
-      </dd>
+      </dd></div>
     </dl>
   </section>
 
-  <nav class="turn"><a href="old.html">← All work</a><a class="go" href="old-bill-hold.html">Next: Hold a bill and bring it back</a></nav>
+  <nav class="turn"><a href="old.html">All work</a><a class="go" href="old-bill-hold.html">Next: Hold a bill and bring it back</a></nav>
 </main>
+<footer>Billcraft beta 0.1.0. The shop, people and numbers in the pictures are made up.</footer>
 </body>
 </html>
