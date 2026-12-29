@@ -10,6 +10,7 @@ The shop, people and numbers in the pictures are made up.
 | `new.html`, `new-01-…` to `new-16-…` | New customer: the 16 steps, one page each |
 | `old.html`, `old-…` | Old customer: a list with a search box, and one page for each work |
 | `style.css`, `images/` | The look and the pictures |
+| `theme.js` | The light and dark button |
 | `fonts/` | IBM Plex Sans, the app's font, unchanged from IBM's `@ibm/plex-sans` 2.0.0 (SIL Open Font License, `fonts/OFL.txt`) |
 | `project/` | Not part of the guide: BillCraft's design screens (`design/`) and pull request review pictures (`changes/<change-id>/`) |
 
