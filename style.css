@@ -2,11 +2,9 @@
 @font-face { font-family: "IBM Plex Sans"; src: url(fonts/IBMPlexSans-Regular.woff2) format("woff2"); font-weight: 400; font-display: swap; }
 @font-face { font-family: "IBM Plex Sans"; src: url(fonts/IBMPlexSans-SemiBold.woff2) format("woff2"); font-weight: 600 700; font-display: swap; }
 
-/* The app's own colours: light, then dark for readers whose device is set to dark. --mark is only for the numbers on pictures. */
-:root { color-scheme: light dark; --ink: #0a0a0b; --soft: #62626c; --line: #e6e6ea; --back: #fff; --sunk: #f4f4f5; --link: #0f766e; --mark: #c8400c; }
-@media (prefers-color-scheme: dark) {
-  :root { --ink: #f4f4f5; --soft: #a1a1aa; --line: #2b2b32; --back: #0f0f11; --sunk: #1b1b20; --link: #5eead4; }
-}
+/* The app's own colours: light, then dark. theme.js sets data-theme. --mark is only for the numbers on pictures. */
+:root { color-scheme: light; --ink: #0a0a0b; --soft: #62626c; --line: #e6e6ea; --back: #fff; --sunk: #f4f4f5; --link: #0f766e; --mark: #c8400c; }
+:root[data-theme="dark"] { color-scheme: dark; --ink: #f4f4f5; --soft: #a1a1aa; --line: #2b2b32; --back: #0f0f11; --sunk: #1b1b20; --link: #5eead4; }
 * { box-sizing: border-box; min-width: 0; }
 html { scroll-padding-top: 1.5rem; }
 body { margin: 0; color: var(--ink); background: var(--back); font: 1rem/1.6 "IBM Plex Sans", system-ui, sans-serif; display: grid; grid-template-columns: minmax(0, 1fr) 13rem minmax(0, 57rem) minmax(0, 1fr); column-gap: 3.5rem; }
@@ -28,6 +26,12 @@ a { color: var(--link); text-underline-offset: .2em; }
 .top nav a { display: flex; align-items: center; color: var(--soft); text-decoration: none; border-bottom: 2px solid transparent; margin-bottom: -1px; }
 .top nav a:hover, .top nav a[aria-current] { color: var(--ink); }
 .top nav a[aria-current] { border-color: var(--ink); }
+#theme { align-self: center; width: 2.75rem; height: 2.75rem; margin-right: -.7rem; padding: .7rem; border: 0; border-radius: 50%; background: none; color: var(--soft); cursor: pointer; }
+#theme:hover { color: var(--ink); background: var(--sunk); }
+#theme svg { width: 100%; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.moon, .day { display: block; }
+.sun, .night, [data-theme="dark"] .moon, [data-theme="dark"] .day { display: none; }
+[data-theme="dark"] .sun, [data-theme="dark"] .night { display: block; }
 footer { grid-column: 1 / -1; margin-top: 5rem; padding-block: 1.5rem 2.5rem; border-top: 1px solid var(--line); color: var(--soft); font-size: .875rem; padding-inline: max(3.5rem, calc((100% - 73.5rem) / 2)); }
 
 /* A page of steps, with the other pages of its group beside it */
@@ -103,7 +107,7 @@ main > .set { margin-top: 2rem; padding-top: 2rem; }
 .hero { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 4rem; align-items: center; }
 .hero h1 { font-size: clamp(2.25rem, 4vw, 3.25rem); line-height: 1.08; }
 .hero .lead { margin-top: 1rem; }
-.hero img { display: block; width: 100%; height: auto; border: 1px solid var(--line); border-radius: .75rem; }
+.hero img { width: 100%; height: auto; border: 1px solid var(--line); border-radius: .75rem; }
 .pick { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem 1.75rem; margin-top: 1.75rem; }
 .pick a:not(.go) { color: var(--ink); font-weight: 600; padding: .6rem 0; }
 .two { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 4rem; margin-top: 4rem; }
@@ -140,7 +144,7 @@ kbd { font: 600 .8125rem "IBM Plex Sans", system-ui, sans-serif; padding: .1rem 
 @media (max-width: 45rem) {
   .top { height: 3.5rem; }
   .brand { font-size: 0; gap: 0; }
-  .top nav { font-size: .9375rem; }
+  .top nav { font-size: .9375rem; gap: 1rem; }
   main { padding-top: 1.75rem; }
   h1 { font-size: 1.75rem; }
   .lead { font-size: 1.0625rem; }
@@ -163,7 +167,7 @@ kbd { font: 600 .8125rem "IBM Plex Sans", system-ui, sans-serif; padding: .1rem 
 }
 /* Paper stays light. */
 @media print {
-  :root { color-scheme: light; --ink: #0a0a0b; --soft: #62626c; --line: #e6e6ea; --back: #fff; --sunk: #f4f4f5; --link: #0f766e; }
+  :root[data-theme] { color-scheme: light; --ink: #0a0a0b; --soft: #62626c; --line: #e6e6ea; --back: #fff; --sunk: #f4f4f5; --link: #0f766e; }
   .part { break-inside: avoid; }
   .top nav, aside, .turn { display: none; }
 }
