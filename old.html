@@ -10,12 +10,160 @@
 <main class="narrow">
   <p class="home"><a href="index.html">← Start page</a></p>
   <h1>Old customer</h1>
-  <p class="lead">Choose your work, then open the question you have.</p>
+  <p class="lead">What do you want to do? Work marked Manager is for managers and the owner. Work marked Owner is only for the owner.</p>
+  <p class="find"><input type="search" id="find" placeholder="Search, such as refund or khata" aria-label="Search the work" autocomplete="off"></p>
+  <p class="hint" id="none" hidden>Nothing matches. Try one shorter word.</p>
 
-  <div class="cards">
-    <a class="card" href="owner.html"><b>Owner or manager</b><span>Stock, suppliers, returns, khata, reports, staff and backup.</span></a>
-    <a class="card" href="counter.html"><b>Counter</b><span>Bills, payments, khata, discounts, old bills and shifts.</span></a>
-  </div>
+  <h2 class="group" id="billing">Make a bill</h2>
+  <ul class="list">
+    <li data-find="The everyday bill, from scanning to giving change."><a href="old-bill-cash.html"><b>Make a cash bill</b></a></li>
+    <li data-find="Use this when an item has no barcode, or the barcode does not scan."><a href="old-bill-find-item.html"><b>Find an item by name</b></a></li>
+    <li data-find="You can change a line until you take the payment."><a href="old-bill-change-line.html"><b>Change or remove an item on the bill</b></a></li>
+    <li data-find="Phones, laptops and other things with an IMEI or serial number on the box."><a href="old-bill-serial.html"><b>Sell a phone or other item with a serial number</b></a></li>
+    <li data-find="For sugar, rice, vegetables and other things you weigh."><a href="old-bill-weight.html"><b>Sell loose goods by weight</b></a></li>
+    <li data-find="Choose the batch, so the right stock goes down."><a href="old-bill-batch.html"><b>Sell medicine or other items with batches</b></a></li>
+    <li data-find="Do this for a khata sale, or when the customer wants their name or GST number on the bill."><a href="old-bill-customer.html"><b>Put a customer on the bill</b></a></li>
+    <li data-find="Give a percent or an amount in rupees."><a href="old-bill-discount.html"><b>Give a discount on the whole bill</b></a></li>
+    <li data-find="The customer forgot something? Keep the bill and serve the next person."><a href="old-bill-hold.html"><b>Hold a bill and bring it back</b></a></li>
+    <li data-find="The customer does not want anything. Clear the bill before you take money."><a href="old-bill-discard.html"><b>Throw away a bill</b></a></li>
+  </ul>
+
+  <h2 class="group" id="payment">Take payment</h2>
+  <ul class="list">
+    <li data-find="Billcraft works out the change for you."><a href="old-pay-cash.html"><b>Take cash</b></a></li>
+    <li data-find="First see that the money has come. Then save it here."><a href="old-pay-upi-card.html"><b>Take UPI, card or wallet</b></a></li>
+    <li data-find="One bill can be paid in two or more ways."><a href="old-pay-two-ways.html"><b>Take part cash and part UPI or card</b></a></li>
+    <li data-find="The bill is added to what the customer owes."><a href="old-pay-khata.html"><b>Sell on khata (pay later)</b></a></li>
+  </ul>
+
+  <h2 class="group" id="bills">Old bills</h2>
+  <ul class="list">
+    <li data-find="Every bill you made is kept."><a href="old-find-bill.html"><b>Find an old bill</b></a></li>
+    <li data-find="For a customer who lost the bill."><a href="old-print-bill.html"><b>Print a bill again, or make a PDF</b></a></li>
+    <li data-find="These bills show an amount due in the list."><a href="old-unpaid-bill.html"><b>Take payment for an unpaid bill</b></a></li>
+  </ul>
+
+  <h2 class="group" id="returns">Returns and wrong bills</h2>
+  <ul class="list">
+    <li data-find="The customer can bring back all or some of the goods."><a href="old-return-goods.html"><b>Take goods back and give a refund</b><em>Manager</em></a></li>
+    <li data-find="The customer has not paid yet, so the khata goes down."><a href="old-return-khata.html"><b>Take back goods sold on khata</b><em>Manager</em></a></li>
+    <li data-find="The goods came back, but the money was not given yet."><a href="old-refund-later.html"><b>Finish a refund that was left open</b><em>Manager</em></a></li>
+    <li data-find="Only a bill that is not paid can be cancelled. You cannot undo this."><a href="old-cancel-bill.html"><b>Cancel a wrong bill</b><em>Manager</em></a></li>
+  </ul>
+
+  <h2 class="group" id="khata">Customers and khata</h2>
+  <ul class="list">
+    <li data-find="You can also do this while you make a bill."><a href="old-customer-add.html"><b>Add a customer</b></a></li>
+    <li data-find="For a new phone number, address or GST number."><a href="old-customer-edit.html"><b>Change a customer's details</b><em>Manager</em></a></li>
+    <li data-find="And how much, and since when."><a href="old-khata-who-owes.html"><b>See who owes you money</b></a></li>
+    <li data-find="The customer can pay all or part of what they owe."><a href="old-khata-payment.html"><b>Take a khata payment</b></a></li>
+    <li data-find="Billcraft stops a khata sale that goes above the limit."><a href="old-khata-limit.html"><b>Set a khata limit</b><em>Manager</em></a></li>
+    <li data-find="This is called a write off. You cannot undo it."><a href="old-khata-write-off.html"><b>Clear a khata that will never be paid</b><em>Manager</em></a></li>
+  </ul>
+
+  <h2 class="group" id="items">Items and stock</h2>
+  <ul class="list">
+    <li data-find="Do this once for each thing you sell."><a href="old-item-add.html"><b>Add a new item</b><em>Manager</em></a></li>
+    <li data-find="See the price, the tax and how many are left."><a href="old-item-find.html"><b>Find an item and see its stock</b><em>Manager</em></a></li>
+    <li data-find="Use this when your count on the shelf is not the same as in Billcraft."><a href="old-stock-correct.html"><b>Correct the stock</b><em>Manager</em></a></li>
+  </ul>
+
+  <h2 class="group" id="purchases">Buy from suppliers</h2>
+  <ul class="list">
+    <li data-find="A supplier is a person or company you buy goods from."><a href="old-supplier.html"><b>Add or change a supplier</b><em>Manager</em></a></li>
+    <li data-find="Copy the supplier's bill. The stock goes up when you save."><a href="old-purchase.html"><b>Enter goods you bought</b><em>Manager</em></a></li>
+    <li data-find="Add the goods to stock now, and the bill later."><a href="old-purchase-no-bill.html"><b>Goods came before the bill</b><em>Manager</em></a></li>
+    <li data-find="The bill goes away, but the goods stay in stock."><a href="old-purchase-cancel.html"><b>Cancel a supplier's bill you entered wrongly</b><em>Manager</em></a></li>
+    <li data-find="You can pay all or part of it."><a href="old-supplier-pay.html"><b>See what you owe and pay a supplier</b><em>Manager</em></a></li>
+  </ul>
+
+  <h2 class="group" id="shift">Cash drawer (shift)</h2>
+  <ul class="list">
+    <li data-find="Count the cash before you start, so you can check it at the end."><a href="old-shift-open.html"><b>Open your shift</b></a></li>
+    <li data-find="Do this at the end of the day, or when another person takes the counter."><a href="old-shift-close.html"><b>Close your shift</b></a></li>
+  </ul>
+
+  <h2 class="group" id="reports">Reports and GST</h2>
+  <ul class="list">
+    <li data-find="Bills, returns, and how the money came."><a href="old-report-day.html"><b>See today's sales</b><em>Manager</em></a></li>
+    <li data-find="For a week, a month or a year."><a href="old-report-sales.html"><b>See sales for any dates</b><em>Manager</em></a></li>
+    <li data-find="The value of everything in the shop, by category."><a href="old-report-stock.html"><b>See what your stock is worth</b><em>Manager</em></a></li>
+    <li data-find="The tax for each GST rate."><a href="old-report-gst.html"><b>See how much GST you collected</b><em>Manager</em></a></li>
+    <li data-find="Your accountant uses this file for the GST return."><a href="old-report-gstr1.html"><b>Make the GSTR-1 file</b><em>Owner</em></a></li>
+  </ul>
+
+  <h2 class="group" id="staff">Staff and counters</h2>
+  <ul class="list">
+    <li data-find="Give each person their own login. Then you know who made each bill."><a href="old-staff-add.html"><b>Add a staff member</b><em>Manager</em></a></li>
+    <li data-find="Use this when a new person is at the counter and nobody is signed in."><a href="old-staff-add-signin.html"><b>Add a staff member from the sign-in page</b><em>Manager</em></a></li>
+    <li data-find="For example, when a cashier becomes a manager."><a href="old-staff-change.html"><b>Change a name or account type</b><em>Manager</em></a></li>
+    <li data-find="You do not need the old PIN."><a href="old-staff-pin.html"><b>Give a new PIN to a person who forgot it</b><em>Manager</em></a></li>
+    <li data-find="Their old bills stay."><a href="old-staff-stop.html"><b>Stop the login of a person who left</b><em>Manager</em></a></li>
+    <li data-find="When someone comes back to work."><a href="old-staff-back.html"><b>Let a person back in</b><em>Manager</em></a></li>
+    <li data-find="Each billing counter has its own bill numbers."><a href="old-counter-add.html"><b>Add a counter</b><em>Owner</em></a></li>
+    <li data-find="A closed counter cannot make bills. Its old bills stay."><a href="old-counter-change.html"><b>Rename or close a counter</b><em>Owner</em></a></li>
+    <li data-find="New bills on this PC then get the numbers of that counter."><a href="old-counter-this-pc.html"><b>Change the counter of this PC</b><em>Owner</em></a></li>
+  </ul>
+
+  <h2 class="group" id="settings">Printer, backup and sign in</h2>
+  <ul class="list">
+    <li data-find="So that every bill prints by itself."><a href="old-printer.html"><b>Set up the printer</b><em>Owner</em></a></li>
+    <li data-find="Billcraft makes one every day. Make your own copy too."><a href="old-backup.html"><b>Make a backup</b><em>Manager</em></a></li>
+    <li data-find="For a new PC, or when the old data is damaged."><a href="old-restore.html"><b>Bring back your data from a backup</b><em>Owner</em></a></li>
+    <li data-find="Do this if another person has seen it."><a href="old-change-pin.html"><b>Change your own PIN or password</b></a></li>
+    <li data-find="Use one of the ten recovery codes you wrote on paper."><a href="old-forgot-password.html"><b>You forgot the owner password</b><em>Owner</em></a></li>
+    <li data-find="Do this if you lost the paper, or used most of the codes."><a href="old-recovery-codes.html"><b>Make new recovery codes</b><em>Owner</em></a></li>
+    <li data-find="Check these in order."><a href="old-sign-in-problem.html"><b>You cannot sign in</b></a></li>
+    <li data-find="Two small things that help."><a href="old-screen-help.html"><b>Dark screen, and what the words mean</b></a></li>
+  </ul>
+
+  <section>
+    <h2>Quick keys on the Billing page</h2>
+    <p>You can do everything with the mouse. These keys are faster.</p>
+    <table>
+      <tr><td><kbd>F1</kbd></td><td>What the words mean</td></tr>
+      <tr><td><kbd>F3</kbd></td><td>Find an item by name</td></tr>
+      <tr><td><kbd>F4</kbd></td><td>Add a customer</td></tr>
+      <tr><td><kbd>F6</kbd></td><td>Give a discount</td></tr>
+      <tr><td><kbd>F8</kbd></td><td>Hold the bill</td></tr>
+      <tr><td><kbd>F9</kbd></td><td>Open held bills</td></tr>
+      <tr><td><kbd>F10</kbd></td><td>Pay</td></tr>
+      <tr><td><kbd>F12</kbd></td><td>Sign out</td></tr>
+      <tr><td><kbd>Delete</kbd></td><td>Remove the chosen item</td></tr>
+      <tr><td><kbd>Ctrl+Z</kbd></td><td>Undo</td></tr>
+      <tr><td><kbd>Ctrl+P</kbd></td><td>Print a bill again</td></tr>
+      <tr><td><kbd>Esc</kbd></td><td>Close a box</td></tr>
+    </table>
+  </section>
+
+  <section class="known">
+    <h2>Known problem</h2>
+    <p><b>New item is only for things you count.</b> Phones with serial numbers, loose goods and medicine batches cannot be added on that page yet.</p>
+  </section>
+
+  <script>
+  {
+    const box = document.getElementById('find'), lists = [...document.querySelectorAll('ul.list')];
+    const show = () => {
+      const words = box.value.toLowerCase().split(/\s+/).filter(Boolean);
+      let any = false;
+      for (const list of lists) {
+        const name = list.previousElementSibling, group = name.textContent;
+        let some = false;
+        for (const li of list.children) {
+          const text = (group + ' ' + li.textContent + ' ' + li.dataset.find).toLowerCase();
+          li.hidden = !words.every(w => text.includes(w));
+          some ||= !li.hidden;
+        }
+        list.hidden = name.hidden = !some;
+        any ||= some;
+      }
+      document.getElementById('none').hidden = any;
+    };
+    box.addEventListener('input', show);
+    show();
+  }
+  </script>
 </main>
 </body>
 </html>
