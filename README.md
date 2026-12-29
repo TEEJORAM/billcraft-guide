@@ -18,9 +18,9 @@ The shop, people and numbers in the pictures are made up.
 1. Copy the page that is most like the one you need, and give it a short name, such as `old-bill-cash.html`.
 2. Say who can do the work on the line under the title. Name every button as the app shows it. One short sentence for each step.
 3. Put what can go wrong at the end, in the `wrong` part, with the message as the app shows it.
-4. Add the page to its group in `old.html`. Write `Manager` or `Owner` after the name if a cashier cannot do it. `data-find` holds more words for the search box. Then change the green Next button of the page before it.
-5. For a New customer page, change the Back and Next links beside it, "Step 3 of 16" and `new.html`.
-6. Change the date and the version at the bottom of `index.html`. When the known problem is fixed, remove it from the end of `old.html` and from `old-item-add.html`.
+4. Add the page to its group in `old.html`. Write `Manager` or `Owner` after the name if a cashier cannot do it. `data-find` holds more words for the search box. Then add it to the side menu (`aside`) of every page in the group, and change the Next button of the page before it.
+5. For a New customer page, change the Back and Next links beside it, "Step 3 of 16", the side menu and `new.html`.
+6. The version is in the `footer` of every page. Change it in all of them. When the known problem is fixed, remove it from the end of `old.html` and from `old-item-add.html`.
 
 ### Pictures
 
