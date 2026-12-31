@@ -15,7 +15,7 @@
 <main class="index">
   <h1>Old customer</h1>
   <p class="lead">What do you want to do?</p>
-  <p class="find"><input type="search" id="find" placeholder="Search, such as refund or khata" aria-label="Search the work" autocomplete="off"></p>
+  <p class="find"><input type="search" id="find" placeholder="Search, such as refund or balance" aria-label="Search the work" autocomplete="off"></p>
   <p id="none" hidden>Nothing matches. Try one shorter word.</p>
 
   <section class="set" id="billing">
@@ -27,7 +27,7 @@
       <li data-find="Phones, laptops and other things with an IMEI or serial number on the box."><a href="old-bill-serial.html">Sell a phone or other item with a serial number</a></li>
       <li data-find="For sugar, rice, vegetables and other things you weigh."><a href="old-bill-weight.html">Sell loose goods by weight</a></li>
       <li data-find="Choose the batch, so the right stock goes down."><a href="old-bill-batch.html">Sell medicine or other items with batches</a></li>
-      <li data-find="Do this for a khata sale, or when the customer wants their name or GST number on the bill."><a href="old-bill-customer.html">Put a customer on the bill</a></li>
+      <li data-find="Do this for a pay later sale, or when the customer wants their name or GST number on the bill."><a href="old-bill-customer.html">Put a customer on the bill</a></li>
       <li data-find="Give a percent or an amount in rupees."><a href="old-bill-discount.html">Give a discount on the whole bill</a></li>
       <li data-find="The customer forgot something? Keep the bill and serve the next person."><a href="old-bill-hold.html">Hold a bill and bring it back</a></li>
       <li data-find="The customer does not want anything. Clear the bill before you take money."><a href="old-bill-discard.html">Throw away a bill</a></li>
@@ -39,7 +39,7 @@
       <li data-find="Billcraft works out the change for you."><a href="old-pay-cash.html">Take cash</a></li>
       <li data-find="First see that the money has come. Then save it here."><a href="old-pay-upi-card.html">Take UPI, card or wallet</a></li>
       <li data-find="One bill can be paid in two or more ways."><a href="old-pay-two-ways.html">Take part cash and part UPI or card</a></li>
-      <li data-find="The bill is added to what the customer owes."><a href="old-pay-khata.html">Sell on khata (pay later)</a></li>
+      <li data-find="The bill is added to what the customer owes."><a href="old-pay-later.html">Sell now, get paid later</a></li>
     </ul>
   </section>
   <section class="set" id="bills">
@@ -54,20 +54,21 @@
     <h2>Returns and wrong bills</h2>
     <ul>
       <li data-find="The customer can bring back all or some of the goods."><a href="old-return-goods.html">Take goods back and give a refund</a> <em>Manager</em></li>
-      <li data-find="The customer has not paid yet, so the khata goes down."><a href="old-return-khata.html">Take back goods sold on khata</a> <em>Manager</em></li>
+      <li data-find="The customer has not paid yet, so the balance due goes down."><a href="old-return-account.html">Take back goods sold on account</a> <em>Manager</em></li>
       <li data-find="The goods came back, but the money was not given yet."><a href="old-refund-later.html">Finish a refund that was left open</a> <em>Manager</em></li>
       <li data-find="Only a bill that is not paid can be cancelled. You cannot undo this."><a href="old-cancel-bill.html">Cancel a wrong bill</a> <em>Manager</em></li>
     </ul>
   </section>
-  <section class="set" id="khata">
-    <h2>Customers and khata</h2>
+  <section class="set" id="customer-accounts">
+    <span id="khata"></span>
+    <h2>Customer accounts</h2>
     <ul>
       <li data-find="You can also do this while you make a bill."><a href="old-customer-add.html">Add a customer</a></li>
       <li data-find="For a new phone number, address or GST number."><a href="old-customer-edit.html">Change a customer's details</a> <em>Manager</em></li>
-      <li data-find="And how much, and since when."><a href="old-khata-who-owes.html">See who owes you money</a></li>
-      <li data-find="The customer can pay all or part of what they owe."><a href="old-khata-payment.html">Take a khata payment</a></li>
-      <li data-find="Billcraft stops a khata sale that goes above the limit."><a href="old-khata-limit.html">Set a khata limit</a> <em>Manager</em></li>
-      <li data-find="This is called a write off. You cannot undo it."><a href="old-khata-write-off.html">Clear a khata that will never be paid</a> <em>Manager</em></li>
+      <li data-find="And how much, and since when."><a href="old-account-who-owes.html">See who owes you money</a></li>
+      <li data-find="The customer can pay all or part of what they owe."><a href="old-account-payment.html">Receive a payment</a></li>
+      <li data-find="Billcraft stops a pay later sale that goes above the limit."><a href="old-account-limit.html">Set a credit limit</a> <em>Manager</em></li>
+      <li data-find="This is called a write off. You cannot undo it."><a href="old-account-write-off.html">Write off a balance that will never be paid</a> <em>Manager</em></li>
     </ul>
   </section>
   <section class="set" id="items">
