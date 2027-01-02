@@ -1,0 +1,15 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "if [ \"$OS\" = Windows_NT ]; then python -I \"$CLAUDE_PROJECT_DIR/tools/skill-refresh/refresh.py\" session; else python3 -I \"$CLAUDE_PROJECT_DIR/tools/skill-refresh/refresh.py\" session; fi",
+            "timeout": 120
+          }
+        ]
+      }
+    ]
+  }
+}
